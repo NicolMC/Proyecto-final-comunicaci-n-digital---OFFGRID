@@ -1,1 +1,15 @@
+# App-Blu (aplicación móvil)
 
+Aplicación de chat creada con MIT App Inventor que se conecta por BLE
+(servicio tipo Nordic UART) a los nodos PICO_A y PICO_B.
+
+## Cómo abrirla
+1. Entra a https://ai2.appinventor.mit.edu
+2. Projects → Import project (.aia) from my computer
+3. Selecciona App-Blu.aia
+
+## Funciones
+- Buscar y conectar con el nodo (PICO_A o PICO_B)
+- Enviar y recibir mensajes de chat
+- Mostrar estado de enlace y batería
+- Protocolo de líneas: "M|texto" = mensaje de chat, "S|..." = estado
