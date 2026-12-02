@@ -121,7 +121,7 @@ Eficiencia máxima de datos de aplicación dentro del payload: 11/16 = **68,75 %
 </p>
 
 <details>
-<summary><b>📡 Espectro de 2,4 GHz (referencia vs. transmisión)</b></summary>
+<summary><b> Espectro de 2,4 GHz (referencia vs. transmisión)</b></summary>
 <p align="center">
   <img src="docs/images/14_espectro_referencia.png" alt="Espectro referencia" width="48%">
   <img src="docs/images/15_espectro_transmision.png" alt="Espectro durante transmisión" width="48%">
@@ -129,7 +129,7 @@ Eficiencia máxima de datos de aplicación dentro del payload: 11/16 = **68,75 %
 </details>
 
 <details>
-<summary><b>🔍 Capturas BLE y SPI</b></summary>
+<summary><b> Capturas BLE y SPI</b></summary>
 <p align="center">
   <img src="docs/images/07_ble_anuncio_pico_a.png" alt="Anuncio BLE" width="48%">
   <img src="docs/images/08_ble_connect_ind.png" alt="CONNECT_IND" width="48%">
@@ -140,7 +140,7 @@ Eficiencia máxima de datos de aplicación dentro del payload: 11/16 = **68,75 %
 </details>
 
 <details>
-<summary><b>📱 Aplicación App-Blu</b></summary>
+<summary><b> Aplicación App-Blu</b></summary>
 <p align="center">
   <img src="docs/images/11_app_blu_ipad.png" alt="App-Blu en iPad" width="60%">
   <img src="docs/images/10_app_inventor_bloques.png" alt="Bloques de MIT App Inventor" width="30%">
