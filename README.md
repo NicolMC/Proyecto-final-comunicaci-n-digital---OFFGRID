@@ -19,7 +19,7 @@ escribe en tu teléfono, el mensaje viaja por radio de 2,4 GHz y aparece en el t
 
 ---
 
-## 🎯 ¿Qué es OFFGRID?
+##  ¿Qué es OFFGRID?
 
 OFFGRID es un sistema de comunicación para **zonas sin cobertura celular ni Wi-Fi** (senderismo, fincas, eventos, zonas de obra). El usuario no necesita saber nada técnico: se conecta con su teléfono por Bluetooth a un pequeño dispositivo de bajo costo y escribe.
 
@@ -29,7 +29,7 @@ OFFGRID es un sistema de comunicación para **zonas sin cobertura celular ni Wi-
 | El usuario ya tiene un teléfono | Interfaz por **BLE** y app tipo chat (**App-Blu**) |
 | Los dispositivos de comunicación son caros | Hardware de bajo costo y bajo consumo (Pico 2 W + nRF24L01+) |
 
-## 🧭 Arquitectura
+##  Arquitectura
 
 ```mermaid
 flowchart LR
@@ -55,15 +55,15 @@ flowchart LR
   <img src="docs/images/02_diagrama_software.png" alt="Diagrama de software" width="48%">
 </p>
 
-## ✨ Características
+##  Características
 
-- 🔗 **Doble enlace**: BLE hacia el teléfono, nRF24L01+ (GFSK, 2,4 GHz) entre nodos.
-- 🧩 **Fragmentación y reensamblado** automático de mensajes largos.
-- 📲 **App móvil propia** (App-Blu, MIT App Inventor) con mensajes de chat e indicadores de estado/batería.
-- 🔋 **Bajo costo y bajo consumo**, alimentable por USB o batería externa.
-- 🔬 **Caracterizado experimentalmente**: sniffer BLE, analizador lógico SPI, analizador de espectro y medición de potencia vs. distancia.
+-  **Doble enlace**: BLE hacia el teléfono, nRF24L01+ (GFSK, 2,4 GHz) entre nodos.
+-  **Fragmentación y reensamblado** automático de mensajes largos.
+-  **App móvil propia** (App-Blu, MIT App Inventor) con mensajes de chat e indicadores de estado/batería.
+-  **Bajo costo y bajo consumo**, alimentable por USB o batería externa.
+-  **Caracterizado experimentalmente**: sniffer BLE, analizador lógico SPI, analizador de espectro y medición de potencia vs. distancia.
 
-## 🔧 Hardware
+##  Hardware
 
 | Componente | Cantidad | Función |
 |---|:---:|---|
@@ -90,7 +90,7 @@ flowchart LR
   <img src="docs/images/05_prototipo_interior.png" alt="Interior del prototipo" width="40%">
 </p>
 
-## 📦 Protocolo de radio
+##  Protocolo de radio
 
 Canal **46 (2446 MHz)**, **1 Mbps**, **0 dBm**, dirección `b"NODE1"`, payload fijo de **16 B**.
 
@@ -105,7 +105,7 @@ Canal **46 (2446 MHz)**, **1 Mbps**, **0 dBm**, dirección `b"NODE1"`, payload f
 
 Eficiencia máxima de datos de aplicación dentro del payload: 11/16 = **68,75 %**.
 
-## 📊 Resultados experimentales
+##  Resultados experimentales
 
 | Prueba | Herramienta | Resultado |
 |---|---|---|
@@ -121,7 +121,7 @@ Eficiencia máxima de datos de aplicación dentro del payload: 11/16 = **68,75 %
 </p>
 
 <details>
-<summary><b>📡 Espectro de 2,4 GHz (referencia vs. transmisión)</b></summary>
+<summary><b> Espectro de 2,4 GHz (referencia vs. transmisión)</b></summary>
 <p align="center">
   <img src="docs/images/14_espectro_referencia.png" alt="Espectro referencia" width="48%">
   <img src="docs/images/15_espectro_transmision.png" alt="Espectro durante transmisión" width="48%">
@@ -129,7 +129,7 @@ Eficiencia máxima de datos de aplicación dentro del payload: 11/16 = **68,75 %
 </details>
 
 <details>
-<summary><b>🔍 Capturas BLE y SPI</b></summary>
+<summary><b> Capturas BLE y SPI</b></summary>
 <p align="center">
   <img src="docs/images/07_ble_anuncio_pico_a.png" alt="Anuncio BLE" width="48%">
   <img src="docs/images/08_ble_connect_ind.png" alt="CONNECT_IND" width="48%">
@@ -140,7 +140,7 @@ Eficiencia máxima de datos de aplicación dentro del payload: 11/16 = **68,75 %
 </details>
 
 <details>
-<summary><b>📱 Aplicación App-Blu</b></summary>
+<summary><b> Aplicación App-Blu</b></summary>
 <p align="center">
   <img src="docs/images/11_app_blu_ipad.png" alt="App-Blu en iPad" width="60%">
   <img src="docs/images/10_app_inventor_bloques.png" alt="Bloques de MIT App Inventor" width="30%">
@@ -151,7 +151,7 @@ Eficiencia máxima de datos de aplicación dentro del payload: 11/16 = **68,75 %
 
 Modelo log-distancia: `Pr(d) = P₀ − 10·n·log₁₀(d/d₀)`, con `d₀ = 1 m`, `P₀ = −44,4 dBm` y `n = 2,42`.
 
-## 🚀 Inicio rápido
+##  Inicio rápido
 
 1. **Montaje**: conecta cada nRF24L01+ a su Pico según la tabla de conexiones y añade el condensador de 10 µF.
 2. **Firmware**: instala MicroPython en cada Pico 2 W, copia `nrf24l01.py` y `main.py` (Thonny) y define `DEVICE_NAME`/`NODE_ID` (`PICO_A`/1 y `PICO_B`/2).
@@ -160,7 +160,7 @@ Modelo log-distancia: `Pr(d) = P₀ − 10·n·log₁₀(d/d₀)`, con `d₀ = 1
 
 Manual completo y solución de problemas: [`docs/MANUAL.md`](docs/MANUAL.md).
 
-## 📁 Estructura del repositorio
+##  Estructura del repositorio
 
 ```
 OFFGRID/
@@ -175,18 +175,18 @@ OFFGRID/
     └── images/                              # Diagramas, capturas y fotos
 ```
 
-## ⚠️ Estado y limitaciones
+##  Estado y limitaciones
 
 Este es un **prototipo académico**. Para ser transparentes con lo que está y no está validado:
 
-- ✅ Validado: enlace BLE teléfono ↔ nodo (ambos sentidos), bus SPI, espectro y potencia recibida vs. distancia.
-- ⏳ Pendiente: caracterizar el tráfico del enlace nRF24L01+ entre nodos y medir la **tasa de entrega de paquetes (PDR)**.
+-  Validado: enlace BLE teléfono ↔ nodo (ambos sentidos), bus SPI, espectro y potencia recibida vs. distancia.
+-  Pendiente: caracterizar el tráfico del enlace nRF24L01+ entre nodos y medir la **tasa de entrega de paquetes (PDR)**.
 - El alcance de ~47 m es una **extrapolación del modelo**, no un alcance demostrado.
 - No es un sistema de emergencia certificado.
 
 **Trabajo futuro**: prueba de alcance (20 mensajes por distancia, criterio PDR ≥ 90 %), medición de latencia y pérdidas, uso de ACK/retransmisiones de Enhanced ShockBurst, y mayor MTU BLE.
 
-## 👥 Equipo
+##  Equipo
 
 Programa de Ingeniería en Telecomunicaciones, **Universidad Militar Nueva Granada** (Bogotá, Colombia).
 
@@ -196,7 +196,7 @@ Programa de Ingeniería en Telecomunicaciones, **Universidad Militar Nueva Grana
 | **Juan Pablo Correa Niño** | App App-Blu, firmware, medición de potencia vs. distancia, ajuste del modelo |
 | **Juan David Acosta** | Design Thinking, diagramas, esquemático, manual, referencias e informe |
 
-## 📚 Referencias principales
+##  Referencias principales
 
 - Nordic Semiconductor, *nRF24L01+ Product Specification v1.0*.
 - Bluetooth SIG, *Bluetooth Core Specification 5.4*.
@@ -204,6 +204,6 @@ Programa de Ingeniería en Telecomunicaciones, **Universidad Militar Nueva Grana
 - T. S. Rappaport, *Wireless Communications: Principles and Practice*, 2.ª ed.
 - Lista completa en el [informe](docs/Informe_proyecto_Final_OFFGRID.pdf).
 
-## 📄 Licencia
+##  Licencia
 
 Distribuido bajo licencia MIT. Consulta [`LICENSE`](LICENSE).
