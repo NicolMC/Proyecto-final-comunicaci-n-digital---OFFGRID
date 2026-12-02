@@ -160,20 +160,6 @@ Modelo log-distancia: `Pr(d) = P₀ − 10·n·log₁₀(d/d₀)`, con `d₀ = 1
 
 Manual completo y solución de problemas: [`docs/MANUAL.md`](docs/MANUAL.md).
 
-##  Estructura del repositorio
-
-```
-OFFGRID/
-├── README.md
-├── LICENSE
-├── codigo/                     # Firmware, pruebas y app (ver codigo/README.md)
-├── data/
-│   └── potencia_vs_distancia.csv
-└── docs/
-    ├── Informe_proyecto_Final_OFFGRID.pdf   # Informe técnico completo (IEEE)
-    ├── MANUAL.md                            # Manual de funcionamiento
-    └── images/                              # Diagramas, capturas y fotos
-```
 
 ##  Estado y limitaciones
 
